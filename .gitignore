@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store

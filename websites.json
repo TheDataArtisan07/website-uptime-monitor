@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Google",
+        "url": "https://www.google.com"
+    },
+    {
+        "name": "Wikipedia",
+        "url": "https://www.wikipedia.org"
+    },
+    {
+        "name": "Python",
+        "url": "https://www.python.org"
+    },
+    {
+        "name": "Mozilla",
+        "url": "https://www.mozilla.org"
+    },
+    {
+        "name": "GitHub",
+        "url": "https://github.com"
+    },
+    {
+        "name": "Stack Overflow",
+        "url": "https://stackoverflow.com"
+    },
+    {
+        "name": "Cloudflare",
+        "url": "https://www.cloudflare.com"
+    },
+    {
+        "name": "Example Domain",
+        "url": "https://example.com"
+    },
+    {
+        "name": "HTTP 503 Test 1",
+        "url": "https://httpbin.org/status/503"
+    },
+    {
+        "name": "HTTP 503 Test 2",
+        "url": "https://httpstat.us/503"
+    }
+]
